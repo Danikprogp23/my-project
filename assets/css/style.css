@@ -1,0 +1,80 @@
+/* CSS reset по заданию */
+:root {
+    box-sizing: border-box;
+    font-size: 16px;
+    --main-bg: #f0f0f0;
+    --header-bg: #222;
+    --footer-bg: #333;
+    --text-light: #ffffff;
+    --text-dark: #222;
+    --accent: #4e8bf5;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: inherit;
+}
+
+/* Основные стили */
+body {
+    font-family: "Sixtyfour Convergence", sans-serif;
+    background: var(--main-bg);
+    color: var(--text-dark);
+}
+
+/* HEADER */
+.site-header {
+    width: 100%;
+    background: var(--header-bg);
+    color: var(--text-light);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.site-header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.main-nav a {
+    color: var(--text-light);
+    margin-left: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.main-nav a:hover {
+    color: var(--accent);
+}
+
+/* MAIN CONTENT */
+.main-content {
+    padding: 40px 30px;
+}
+
+.welcome-block {
+    margin-bottom: 30px;
+}
+
+.welcome-block h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.info-block h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+.site-footer {
+    margin-top: 40px;
+    width: 100%;
+    background: var(--footer-bg);
+    color: var(--text-light);
+    text-align: center;
+    padding: 15px 0;
+}
